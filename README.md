@@ -1,19 +1,49 @@
-# React + Vite
+# Klinikverwaltung
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Verwaltungsanwendung zur Organisation der Aktivitäten einer Klinik und zur Zentralisierung nützlicher Informationen für ihren Betrieb.
 
-Currently, two official plugins are available:
+## Was macht das Projekt
+- Verwaltung von Patientenakten
+- Verwaltung von Ärzten und Mitarbeitern
+- Organisation von Terminen
+- Dashboard zur Anzeige der wichtigsten Informationen
+- Verschiedene Seiten und Oberflächen der Anwendung
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Verwendete Technologien
+- React
+- Vite
+- JavaScript / HTML / CSS
 
-## React Compiler
+## Wie man das Projekt startet
+1. Abhängigkeiten installieren: npm install
+2. Projekt starten: npm run dev
+3. http://localhost:5173 öffnen
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Entwickelt von Adja Coumba Laye Fall.
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+---
 
-## Expanding the Oxlint configuration
+## Version Française
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+# Gestion de Clinique
+
+Application de gestion destinée à organiser les activités d'une clinique et à centraliser les informations utiles à son fonctionnement.
+
+## Ce que fait le projet
+- Gestion des dossiers patients
+- Gestion des médecins et des intervenants
+- Organisation des rendez-vous
+- Tableau de bord pour visualiser les informations principales
+- Différentes pages et interfaces de l'application
+
+## Technologies utilisées
+- React
+- Vite
+- JavaScript / HTML / CSS
+
+## Comment lancer le projet
+1. Installer les dépendances : npm install
+2. Lancer le projet : npm run dev
+3. Ouvrir http://localhost:5173
+
+Développé par Adja Coumba Laye Fall.
