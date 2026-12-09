@@ -2,6 +2,10 @@
 
 Verwaltungsanwendung zur Organisation der Aktivitäten einer Klinik und zur Zentralisierung nützlicher Informationen für ihren Betrieb.
 
+# Blick
+<img width="1315" height="663" alt="cc" src="https://github.com/user-attachments/assets/282fe077-710c-4e7f-be74-de8d688c0231" />
+
+
 ## Was macht das Projekt
 - Verwaltung von Patientenakten
 - Verwaltung von Ärzten und Mitarbeitern
